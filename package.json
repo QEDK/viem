@@ -69,7 +69,7 @@
     "simple-git-hooks": "^2.13.1",
     "size-limit": "^11.2.0",
     "typescript": "catalog:",
-    "vitest": "^4.0.10"
+    "vitest": "^4.1.0"
   },
   "packageManager": "pnpm@10.22.0",
   "engines": {
